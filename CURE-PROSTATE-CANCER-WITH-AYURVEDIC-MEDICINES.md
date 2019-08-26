@@ -6,7 +6,7 @@ Prostate is a small gland found around the urethera which is responsible to crea
 What does the prostate do?
  
 Prostate gland can be found only in males which secrete a fluid that keeps sperm alive and protects them and the genetic code it carries. During ejaculation the prostate contracts and squirts its fluid into the urethra. 
-The sperm travels along two tubes called vas deferens and they carry millions of sperm from the testes to the seminal vesicles which are attached to the prostrate. Extra fluid is added to the semen and later it is sent down to the urethra. Ejaculatory duct is the place where the vas deferens meets the seminal vesicles. 
+The sperm travels along two tubes called vas deferens and they carry millions of sperm from the testes to the seminal vesicles which are attached to the prostrate. Extra fluid is added to the semen and later it is sent down to the urethra. Ejaculatory duct is the place where the vas deferens meets the seminal vesicles.[Best Specialists in Gurgaon](https://umkalhospital.com/our-doctors.php) 
 
 During ejaculation the prostrate contracts and closes off the opening between the bladder and urethra by pushing the semen at great speed. It is due to this reason that it is not possible to urinate and ejaculate at the same time. 
 Facts on Prostate Cancer – 
